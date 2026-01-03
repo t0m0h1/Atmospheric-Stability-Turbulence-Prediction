@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Atmospheric Profile Tool</title>
+</head>
+<body>
+<h1>Atmospheric Wind & Turbulence Profile</h1>
+
+<form method="POST">
+    <label>Wind speed at 10 m (m/s)</label>
+    <input type="number" step="0.1" name="wind_speed" required>
+
+    <label>Surface type</label>
+    <select name="surface">
+        <option value="open">Open</option>
+        <option value="trees">Trees</option>
+        <option value="urban">Urban</option>
+    </select>
+
+    <label>Temperature gradient (°C/m)</label>
+    <input type="number" step="0.01" name="temp_gradient" value="0.02">
+
+    <label>Max height (m)</label>
+    <input type="number" name="max_height" value="120">
+
+    <button type="submit">Generate Profile</button>
+</form>
+</body>
+</html>
